@@ -1,0 +1,54 @@
+{
+  "stations": [
+    { "id": "HYD", "name": "Hyderabad Deccan", "coords": [17.3850, 78.4867], "trains": ["18045","12704"] },
+    { "id": "SC", "name": "Secunderabad Jn",    "coords": [17.4399, 78.4983], "trains": ["18045","12704"] },
+    { "id": "WAR", "name": "Warangal",           "coords": [17.9787, 79.5917], "trains": ["12704"] },
+    { "id": "KHM", "name": "Khammam",            "coords": [17.2503, 80.1494], "trains": ["12704"] },
+    { "id": "BZA", "name": "Vijayawada Jn",      "coords": [16.5062, 80.6480], "trains": ["18045","12704"] },
+    { "id": "ELR", "name": "Eluru",              "coords": [16.7107, 81.0951], "trains": ["12704"] },
+    { "id": "RJY", "name": "Rajahmundry",        "coords": [16.9891, 81.7898], "trains": ["18045","12704"] },
+    { "id": "SLO", "name": "Samalkot Jn",        "coords": [17.0803, 82.1468], "trains": ["12704"] },
+    { "id": "VSKP","name": "Visakhapatnam",      "coords": [17.6868, 83.2185], "trains": ["18045","12704"] },
+    { "id": "VZM", "name": "Vizianagaram Jn",    "coords": [18.1074, 83.3955], "trains": ["18045","12704"] },
+    { "id": "SRK", "name": "Srikakulam Road",    "coords": [18.3335, 83.9007], "trains": ["18045","12704"] },
+    { "id": "BAM", "name": "Brahmapur",          "coords": [19.3310, 84.7949], "trains": ["18045","12704"] },
+    { "id": "KUR", "name": "Khurda Road Jn",     "coords": [20.1710, 85.6180], "trains": ["18045"] },
+    { "id": "BBS", "name": "Bhubaneswar",        "coords": [20.2961, 85.8245], "trains": ["18045","12704"] },
+    { "id": "CTC", "name": "Cuttack",            "coords": [20.4625, 85.8828], "trains": ["18045","12704"] },
+    { "id": "KGP", "name": "Kharagpur Jn",       "coords": [22.3460, 87.2310], "trains": ["18045","12704"] },
+    { "id": "HWH", "name": "Howrah Jn",          "coords": [22.5726, 88.3639], "trains": ["18045","12704"] }
+  ],
+
+  "routes": [
+
+    ["HYD","SC"],
+    ["SC","BZA"],
+    ["BZA","RJY"],
+    ["RJY","VSKP"],
+    ["VSKP","VZM"],
+    ["VZM","SRK"],
+    ["SRK","BAM"],
+    ["BAM","KUR"],
+    ["KUR","BBS"],
+    ["BBS","CTC"],
+    ["CTC","KGP"],
+    ["KGP","HWH"],
+
+
+    ["HYD","SC"],
+    ["SC","WAR"],
+    ["WAR","KHM"],
+    ["KHM","BZA"],
+    ["BZA","ELR"],
+    ["ELR","RJY"],
+    ["RJY","SLO"],
+    ["SLO","VSKP"],
+    ["VSKP","VZM"],
+    ["VZM","SRK"],
+    ["SRK","BAM"],
+    ["BAM","BBS"],
+    ["BBS","CTC"],
+    ["CTC","KGP"],
+    ["KGP","HWH"]
+  ]
+}
